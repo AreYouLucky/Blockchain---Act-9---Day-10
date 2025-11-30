@@ -1,0 +1,142 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "int256",
+						"name": "no1",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "no2",
+						"type": "int256"
+					}
+				],
+				"name": "diff",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "int256",
+						"name": "no1",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "no2",
+						"type": "int256"
+					}
+				],
+				"name": "prod",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "int256",
+						"name": "no1",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "no2",
+						"type": "int256"
+					}
+				],
+				"name": "quotient",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "int256",
+						"name": "no1",
+						"type": "int256"
+					},
+					{
+						"internalType": "int256",
+						"name": "no2",
+						"type": "int256"
+					}
+				],
+				"name": "sum",
+				"outputs": [
+					{
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/activity9.1.sol": "receiver"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/activity9.1.sol": {
+			"keccak256": "0x4ec3ec2fcf10847363d59c3ee2bea27c86dccd267d226b69094801ff4ecd15b1",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://742ec85f25f2ab90fa4f4d69f4036fcce3af6ab639867fb6008cf0ce42a0ac4f",
+				"dweb:/ipfs/QmdBbon8kuqgEqJJtxWtgR2jhuqPJhjKttrGJiTC4jtCTn"
+			]
+		}
+	},
+	"version": 1
+}
